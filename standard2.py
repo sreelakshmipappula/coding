@@ -1,0 +1,12 @@
+a={3,6,2,3,5}
+print(a)
+print(type(a))
+b={3,6,2,3,5}
+print(b)
+print(type(b))
+c={3,6,2,3,5}
+print(c)
+print(type(c))
+d={1:"bhumi",2:"sree",3:"deepu"}
+print(d)
+print(type(d))

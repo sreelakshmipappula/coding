@@ -1,0 +1,9 @@
+a=5
+print(a)
+print(type(a))
+b=5.0
+print(b)
+print(type(b))
+c=5+3j
+print(c)
+print(type(c))
